@@ -3,11 +3,11 @@ This comparison highlights that Agnai and Silly Tavern offer more advanced featu
 # Prepare
 ## Install ST
 The hardware requirements are minimal. LLM do require powerfull software and a lot of memory, while SillyTavern is just 350mb web application. First, you need Node JS on your PC. It's a free software for running websites
-1. Download Node JS here https://nodejs.org/en
-1. Press msi file and install Node JS with all default settings. 
-1. There's 3 ways to install SillyTavern
-    1. Simple: download the latest ST version here.
-    1. Advanced: clone the latest ST version with Github Desktop 
+1. Download Node JS here https://nodejs.org/ ![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/node_js.png)
+3. Press .msi file and install Node JS with all default settings. 
+4. There's 3 ways to install SillyTavern:
+    1. Simple: download .zip of the [latest ST version here](https://github.com/SillyTavern/SillyTavern) and unzip.
+    1. Advanced: [clone the latest ST version with Github Desktop](https://docs.sillytavern.app/installation/windows/#installing-via-github-desktop) 
 
 ## Register on Agnai
 1. Go to https://agnai.chat/login
@@ -16,11 +16,13 @@ The hardware requirements are minimal. LLM do require powerfull software and a l
 ## Register on Horde for free LLMs
 1. Go on https://aihorde.net/register
 1. Sign in any way you like—with Discord, Google, or Github
-1. Your key will be generated in the orange line. Copy and keep it. 
+1. Your key will be generated in the orange line. Copy and keep it
 ### Where do I put my API Key?
-#### On Silly Tavern
+#### SillyTavern
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/horde_key_st.png)
 #### Agnai
-
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/horde_key_agnai_1.png)
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/horde_key_agnai_2.png)
 # Setting your samplers, prompt, and template
 ### A little bit of skipable theory...
 In a nutshell, Large language models are extremely difficult math function of text order prediction.
@@ -36,7 +38,7 @@ In a nutshell, Large language models are extremely difficult math function of te
 Example of how prompt works
 | What system sees     | What user sees |
 | :-: | :-:|
-| [[Contribution guidelines for this project](docs/CONTRIBUTING.md)] |[[Contribution guidelines for this project](docs/CONTRIBUTING.md)]|
+|![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/prompt_system.png)|![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/prompt_user.png)|
 
 
 ## Preset for Silly Tavern
@@ -50,9 +52,12 @@ Find more presets for Agnai in [LINK]
 
 # Making your persona
 ## ST
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/persona_st.png)
 ## Agnai
 In Agnai, you need to create persona as character and impersonate it.
-
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/persona_agnai_1.png)
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/persona_agnai_2.png)
+![enter image description here](https://raw.githubusercontent.com/toadplant/AWR-repository/refs/heads/main/4-tutorial%20materialls/persona_agnai_3.png)
 # Chatting
 ## ST
 1. Upload bot
@@ -65,3 +70,4 @@ In Agnai, you need to create persona as character and impersonate it.
 1. Use lorebook
 
 ### Quality of life Agnai functions for chat
+
